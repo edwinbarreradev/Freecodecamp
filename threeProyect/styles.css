@@ -1,0 +1,46 @@
+body{
+    background-color: rgb(97, 99, 99);
+    text-align: center;
+}
+.oswald-uniquifier{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.superior{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    padding: 10px 20px;
+    margin-left: 500px;
+    margin-right: 500px;
+    border-radius: 10px;
+}
+.phone{
+    background-color: rgb(181, 181, 181);
+    border: 15px solid black ;
+    border-radius: 10px;
+    margin-left: 800px;
+    margin-right: 800px;
+    height: 500px;
+    position: relative;
+}
+img{
+    width: 50%;
+    height: 150px;
+    margin-left: 200px;
+}
+input{
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px 20px;
+}
+label{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+button{
+    border-radius: 10px;
+    padding: 10px 15px;
+}

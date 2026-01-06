@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Creature Search App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>RPG Creature Search</h1>
+      
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Name or ID" required />
+        <button id="search-button">Search</button>
+      </div>
+
+      <div class="results-container">
+        <div class="header-info">
+          <span id="creature-name"></span>
+          <span id="creature-id"></span>
+        </div>
+
+        <div id="sprite-container"></div>
+
+        <div class="physical-stats">
+          <span id="weight"></span>
+          <span id="height"></span>
+        </div>
+
+        <div id="types"></div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="label">HP:</span>
+            <span id="hp"></span>
+          </div>
+          <div class="stat-box">
+            <span class="label">Attack:</span>
+            <span id="attack"></span>
+          </div>
+          <div class="stat-box">
+            <span class="label">Defense:</span>
+            <span id="defense"></span>
+          </div>
+          <div class="stat-box">
+            <span class="label">Sp. Atk:</span>
+            <span id="special-attack"></span>
+          </div>
+          <div class="stat-box">
+            <span class="label">Sp. Def:</span>
+            <span id="special-defense"></span>
+          </div>
+          <div class="stat-box">
+            <span class="label">Speed:</span>
+            <span id="speed"></span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

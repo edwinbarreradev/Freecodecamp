@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caja Registradora Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Cash Register</h1>
+
+        <div class="config-section">
+            <label for="price-input">Precio del Artículo ($):</label>
+            <input type="number" id="price-input" step="0.01" value="19.50">
+        </div>
+
+        <div class="display-screen">
+            <p>Total a Pagar:</p>
+            <span id="price-display">$19.50</span>
+        </div>
+
+        <div class="input-section">
+            <label for="cash">Efectivo del Cliente:</label>
+            <input type="number" id="cash" step="0.01" placeholder="0.00">
+            <button id="purchase-btn">Pagar / Calcular</button>
+        </div>
+
+        <div id="change-due"></div>
+
+        <div class="drawer-info">
+            <h3>Efectivo en Caja:</h3>
+            <div id="cid-list"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
